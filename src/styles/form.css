@@ -1,0 +1,113 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    gap: 20px;
+    
+    background: #000;
+    border: 3px solid var(--retro-orange);
+    box-shadow: 8px 8px 0px var(--retro-orange);
+    color: var(--retro-orange);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 0;
+    font-size: 2.5rem;
+    color: var(--retro-orange);
+    text-shadow: 3px 3px 0px rgba(255, 153, 0, 0.4);
+    text-transform: uppercase;
+}
+
+.container img {
+    /* Filter to make image orange */
+    filter: brightness(0) saturate(100%) invert(48%) sepia(85%) saturate(1915%) hue-rotate(1deg) brightness(105%) contrast(105%);
+    margin-bottom: 15px;
+    image-rendering: pixelated;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 2px solid var(--retro-orange);
+    background: #000;
+    color: var(--retro-orange);
+    font-size: 1.2rem;
+    font-family: inherit;
+    outline: none;
+}
+
+input::placeholder, select::placeholder {
+    color: rgba(255, 153, 0, 0.5);
+    text-transform: uppercase;
+}
+
+input:focus, select:focus {
+    background: #111;
+    box-shadow: inset 0 0 10px rgba(255, 153, 0, 0.2);
+}
+
+select option {
+    background: #000;
+    color: var(--retro-orange);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.6) sepia(1) saturate(5) hue-rotate(350deg);
+    cursor: pointer;
+}
+
+button {
+    padding: 15px;
+    border: 2px solid var(--retro-orange);
+    font-size: 1.4rem;
+    cursor: pointer;
+    background: var(--retro-orange);
+    color: #000;
+    font-family: inherit;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: none;
+    box-shadow: 4px 4px 0px rgba(255, 153, 0, 0.5);
+}
+
+button:hover {
+    background: #000;
+    color: var(--retro-orange);
+}
+
+button:active {
+    box-shadow: none;
+    transform: translate(4px, 4px);
+}
+
+a {
+    color: var(--retro-orange);
+    text-decoration: underline;
+    font-size: 1.1rem;
+}
+
+a:hover {
+    background: var(--retro-orange);
+    color: #000;
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+.container > div:last-child {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
